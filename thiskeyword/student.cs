@@ -21,7 +21,7 @@ namespace thiskeyword
             Console.WriteLine("student name is " + sname);
         }
     }
-        internal class Class1
+        internal class student
     {
         static void Main(string[] args)
         {
